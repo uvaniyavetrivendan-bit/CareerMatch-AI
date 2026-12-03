@@ -278,3 +278,23 @@ The current authentication mechanism is intended for prototype use, not producti
 Working prototype with successful end-to-end demonstration.
 
 Developed as a learning-oriented AI engineering project exploring LLM integration, structured outputs, function calling, database management, and interactive application development.
+
+## Application Demonstration
+
+The application was successfully tested using a synthetic candidate resume.
+
+### Demonstration Results
+
+- Technical skills extracted: 11
+- Job roles analyzed: 6
+- Highest skill compatibility score: 100%
+- LLM function calling: Verified
+- Skill gap identification: Successful
+- Personalized career recommendations: Generated
+
+### View Application Output
+
+[View Complete Application Demo (PDF)](CareerMatch%20AI%20web%20streamlit%20result.pdf)
+
+Matching scores represent skill coverage, not hiring probability.
+
